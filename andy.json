@@ -1,9 +1,9 @@
 {
-    "name": "your_favorite_name",
+    "name": "andy",
 
-    "model": "your_favorite_model",
+    "model": "gpt-5-nano",
     
-    "commentline1": "You will have to put your AI model in \"your_favorite_model\" before using.",
+    "commentline1": "You will have to put your AI model in \"gpt-5-nano\" before using.",
     "commentline2": "Example: gpt-4o-mini",
     "commentline3": "Lists of avalible AIs name is below this",
 
@@ -24,8 +24,5 @@
     "commentline18": "openrouter     | OPENROUTER_API_KEY    | openrouter/anthropic/claude-3.5-sonnet             ",
     "commentline19": "glhf.chat      | GHLF_API_KEY          | glhf/hf:meta-llama/Llama-3.1-405B-Instruct         ",
     "commentline20": "hyperbolic     | HYPERBOLIC_API_KEY    | hyperbolic/deepseek-ai/DeepSeek-V3                 ",
-    "commentline21": "vllm (local)   | n/a                   | vllm/llama3                                        ",
-
-
-    "commentline22": "Note: \"$\" is for padding."
+    "commentline21": "vllm (local)   | n/a                   | vllm/llama3                                        "
 }
